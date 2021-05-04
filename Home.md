@@ -1,6 +1,8 @@
 ![logo IA](https://secure.meetupstatic.com/photos/event/1/6/5/4/600_493145716.jpeg)
+
 ![logo simple ia](https://media-exp1.licdn.com/dms/image/C4D0BAQH49-STuQrZLg/company-logo_200_200/0/1603247261046?e=1628121600&v=beta&t=lhLkV2K2WpWADosrdYj2NZ2NdA8FmNm1LlDgpJLlMU0)
-# Bienvenidos a la wiki de la comunidad IA Chile
+
+# Comunidad IA Chile
 
 ## Origen
 
