@@ -4,19 +4,19 @@
 
 ## Origen
 
-### La comunidad IA Chile nace de ...
+ La comunidad IA Chile nace de ...
 
 ## Mision, vision y objetivos:
 
-### Blablabla  blablabla
+ Blablabla  blablabla
 
 ## Principios
 
-### ... y tiene 4 principios:
+ ... y tiene 4 principios:
 
-### Colaboración
-### Impacto Social
-### Diversidad
-### Generación de valor
+- Colaboración
+- Impacto Social
+- Diversidad
+- Generación de valor
 
 ![banner](https://media-exp1.licdn.com/dms/image/C4D1BAQHvKcjFK50evQ/company-background_10000/0/1603395231422?e=1620007200&v=beta&t=3tkEzm2cxDm4XulXPgU29cbdgPMNIRA0O5LyTsccbco)
