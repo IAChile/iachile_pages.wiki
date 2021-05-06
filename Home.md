@@ -16,6 +16,18 @@
 
  ... y tiene 4 principios:
 
+## Iniciativas y proyectos
+
+blablabla blablalba
+
+### Workshops
+
+Los workshops se tratan de ...... El calendario de workshops se puede ver en ESTE enlace.
+
+### Equipos para challenges
+
+### Eventos
+
 - Colaboración
 - Impacto Social
 - Diversidad
