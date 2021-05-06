@@ -22,7 +22,7 @@ blablabla blablalba
 
 ### Workshops
 
-Los workshops se tratan de ...... El calendario de workshops se puede ver en [Workshops](Workshops) enlace.
+Los workshops se tratan de ...... En el siguiente link se puede ver la fecha de los [Workshops](Workshops).
 
 ### Equipos para challenges
 
